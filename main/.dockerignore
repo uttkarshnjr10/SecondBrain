@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log*
+dist
+build
+coverage
+.nyc_output
+.env
+.env.*
+.git
+.gitignore
+.vscode
+*.md
+vitest.config.ts
+drizzle.config.ts
+.dockerignore
+Dockerfile
